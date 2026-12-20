@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.py[cod]
+*.log
+.requirements_installed.lock
+.venv/
+venv/
+.streamlit/
